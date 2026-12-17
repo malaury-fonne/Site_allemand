@@ -306,7 +306,7 @@
           { code: 'A1', label: 'A1 — Débutant' },
           { code: 'A2', label: 'A2 — Élémentaire' },
           { code: 'B1.1', label: 'B1.1 — Intermédiaire' },
-          { code: 'B1-Netzwerk', label: 'B1 — Netzwerk' }
+          { code: 'B1-cours', label: 'B1 — cours' }
         ];
 
         const barsHost = document.getElementById('levelProgressBars');
