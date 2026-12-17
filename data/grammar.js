@@ -139,6 +139,7 @@ window.GRAMMAR_SHEETS = [
       { de: 'Wenn ich mehr Zeit hätte, würde ich mehr lesen.', fr: 'Si j’avais plus de temps, je lirais davantage. (hypothèse irréelle)' },
       { de: 'Du solltest mehr schlafen.', fr: 'Tu devrais dormir davantage. (conseil)' }
     ]
+  },
 ];
 
 // Banque de 52 exercices de grammaire commentés
