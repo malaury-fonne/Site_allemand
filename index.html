@@ -3,6 +3,606 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>DeutschFlow — Vocabulaire Allemand (A1 → B1)</title>
+  <title>DeutschFlow — Vocabulaire Allemand (A1 → B1.1)</title>
+  <link rel="manifest" href="manifest.json">
   <link rel="stylesheet" href="css/style.css">
 </head>
+<body>
+
+  <!-- ========================================================================
+       HEADER & NAVIGATION
+       ======================================================================== -->
+  <header>
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-flag" aria-hidden="true">
+          <span style="background:#111827"></span>
+          <span style="background:#dc2626"></span>
+          <span style="background:#facc15"></span>
+        </div>
+        <span>DeutschFlow</span>
+        <span class="brand-sub">A1 → B1.1</span>
+      </div>
+
+      <nav class="desktop-nav" aria-label="Navigation principale">
+        <button class="nav-btn active" data-tab="home">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9.5z"/></svg>
+          Accueil
+        </button>
+        <button class="nav-btn" data-tab="flashcards">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18"/></svg>
+          Flashcards
+        </button>
+        <button class="nav-btn" data-tab="quiz">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 0 1 5 0c0 1.5-2.5 2-2.5 3.5"/><circle cx="12" cy="16.5" r=".5" fill="currentColor"/></svg>
+          der/die/das
+        </button>
+        <button class="nav-btn" data-tab="write">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+          Écrit
+        </button>
+        <button class="nav-btn" data-tab="conjugation">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h10M4 17h14"/><circle cx="19" cy="12" r="2"/></svg>
+          Conjugaison
+        </button>
+        <button class="nav-btn" data-tab="grammar">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+          Grammaire
+        </button>
+        <button class="nav-btn" data-tab="lexicon">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          Lexique
+        </button>
+      </nav>
+
+      <button class="theme-btn" id="themeToggle" title="Changer le thème" aria-label="Changer le thème clair ou sombre">
+        <svg id="themeIcon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Navigation mobile en bas -->
+  <nav class="mobile-nav" aria-label="Navigation mobile">
+    <button class="nav-btn active" data-tab="home">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9.5z"/></svg>
+      Accueil
+    </button>
+    <button class="nav-btn" data-tab="flashcards">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18"/></svg>
+      Cartes
+    </button>
+    <button class="nav-btn" data-tab="quiz">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 0 1 5 0c0 1.5-2.5 2-2.5 3.5"/><circle cx="12" cy="16.5" r=".5" fill="currentColor"/></svg>
+      Genres
+    </button>
+    <button class="nav-btn" data-tab="write">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+      Écrit
+    </button>
+    <button class="nav-btn" data-tab="conjugation">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h10M4 17h14"/><circle cx="19" cy="12" r="2"/></svg>
+      Verbes
+    </button>
+    <button class="nav-btn" data-tab="grammar">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+      Gramm.
+    </button>
+    <button class="nav-btn" data-tab="lexicon">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+      Lexique
+    </button>
+  </nav>
+
+  <!-- ========================================================================
+       CONTENU PRINCIPAL
+       ======================================================================== -->
+  <main class="container">
+
+    <!-- ==================== 1. ACCUEIL ==================== -->
+    <section id="view-home" class="view active">
+      <h1 class="section-title">Tableau de bord</h1>
+      <p class="section-desc">100 % hors ligne · Sauvegarde automatique dans ton navigateur.</p>
+
+      <div class="grid-4">
+        <div class="stat-card">
+          <span class="stat-label">Mots maîtrisés</span>
+          <span class="stat-value text-das" id="statMastered">0</span>
+          <span class="stat-sub" id="statTotalWords">sur 0 mots</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">À réviser aujourd'hui</span>
+          <span class="stat-value text-der" id="statDue">0</span>
+          <span class="stat-sub">Répétition espacée</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Score Conjugaison</span>
+          <span class="stat-value text-other" id="statConjScore">0 %</span>
+          <span class="stat-sub" id="statConjSub">0 exercices réussis</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Score Grammaire</span>
+          <span class="stat-value text-die" id="statGramScore">0 %</span>
+          <span class="stat-sub" id="statGramSub">0 exercices réussis</span>
+        </div>
+      </div>
+
+      <div class="card mt-1" style="padding:0.85rem 1.15rem;">
+        <div class="flex-between">
+          <div class="flex-gap">
+            <span class="badge badge-warning" id="statStreakBadge">Série : 0 jour</span>
+            <span class="badge badge-level" id="statCustomBadge">0 mot personnel</span>
+          </div>
+          <div class="flex-gap">
+            <button class="btn btn-secondary btn-sm" id="btnHomeGoConj">S'entraîner aux verbes</button>
+            <button class="btn btn-secondary btn-sm" id="btnHomeGoGram">Exercices de grammaire</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-2 mt-2">
+        <!-- Progression par niveau -->
+        <div class="card">
+          <h2 style="font-size:1.1rem; font-weight:700; margin-bottom:1rem;">Progression par niveau</h2>
+          <div id="levelProgressBars"></div>
+          <div class="legend-bar">
+            <span class="badge badge-der">der (masculin)</span>
+            <span class="badge badge-die">die (féminin)</span>
+            <span class="badge badge-das">das (neutre)</span>
+            <span class="badge badge-other">verbes & autres</span>
+          </div>
+        </div>
+
+        <!-- Lancement rapide -->
+        <div class="card">
+          <h2 style="font-size:1.1rem; font-weight:700; margin-bottom:1rem;">Lancer une session rapide</h2>
+          <div class="form-group">
+            <label for="quickLevel">Niveau</label>
+            <select id="quickLevel">
+              <option value="ALL">Tous les niveaux</option>
+              <option value="A1">A1 — Débutant</option>
+              <option value="A2">A2 — Élémentaire</option>
+              <option value="B1.1">B1.1 — Intermédiaire</option>
+              <option value="UPTO_A2">Jusqu'à A2 (A1 + A2)</option>
+              <option value="CUSTOM">Mes mots personnels</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="quickMode">Mode d'entraînement</label>
+            <select id="quickMode">
+              <option value="flashcards_learn">Flashcards — Apprendre (libre)</option>
+              <option value="flashcards_eval">Flashcards — S'évaluer (traduction + SRS)</option>
+              <option value="quiz">Quiz spécial der / die / das</option>
+              <option value="write">Exercice écrit (traduction active)</option>
+            </select>
+          </div>
+          <button type="button" class="btn btn-primary" id="btnQuickStart" style="width:100%;">Démarrer la session</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. FLASHCARDS (APPRENDRE & S'ÉVALUER) ==================== -->
+    <section id="view-flashcards" class="view">
+      <div class="flex-between">
+        <div>
+          <h1 class="section-title">Flashcards</h1>
+          <p class="section-desc" id="fcSubtitle">Explore librement les cartes recto/verso à ton rythme.</p>
+        </div>
+        <span class="badge badge-level" id="fcCounter">0 / 0</span>
+      </div>
+
+      <div class="sub-tabs" role="tablist">
+        <button class="sub-tab-btn active" data-fcsub="learn">Apprendre (libre)</button>
+        <button class="sub-tab-btn" data-fcsub="eval">S'évaluer (traduction + SRS)</button>
+      </div>
+
+      <div class="filters-bar">
+        <select id="fcLevel">
+          <option value="ALL">Niveau : Tous</option>
+          <option value="A1">A1 — Débutant</option>
+          <option value="A2">A2 — Élémentaire</option>
+          <option value="B1.1">B1.1 — Intermédiaire</option>
+          <option value="UPTO_A2">Jusqu'à A2 (A1 + A2)</option>
+          <option value="CUSTOM">Mes mots personnels</option>
+        </select>
+        <select id="fcCategory">
+          <option value="ALL">Thème : Tous</option>
+        </select>
+        <select id="fcDir">
+          <option value="DE_FR">Sens : Allemand → Français</option>
+          <option value="FR_DE">Sens : Français → Allemand</option>
+        </select>
+        <select id="fcEvalPool" class="hidden">
+          <option value="DUE">Paquet : À réviser (SRS)</option>
+          <option value="ALL">Paquet : Tous les mots du filtre</option>
+        </select>
+        <button type="button" class="btn btn-secondary btn-sm" id="btnFcShuffle">Mélanger le paquet</button>
+      </div>
+
+      <div class="flashcard-stage">
+        <div id="fcStageHost"></div>
+
+        <!-- Contrôles Mode 1 : Apprendre -->
+        <div id="fcLearnControls" class="fc-learn-controls hidden">
+          <button type="button" class="btn btn-secondary" id="btnFcPrev">← Précédent</button>
+          <button type="button" class="btn btn-primary" id="btnFcFlip">Retourner la carte</button>
+          <button type="button" class="btn btn-secondary" id="btnFcNext">Suivant →</button>
+        </div>
+
+        <!-- Contrôles Mode 2 : S'évaluer -->
+        <div id="fcEvalInputArea" class="fc-eval-box hidden"></div>
+
+        <div id="fcActions" class="srs-actions hidden">
+          <button class="srs-btn srs-again" data-rate="0">À revoir <span>Cette session (1)</span></button>
+          <button class="srs-btn srs-hard" data-rate="1">Difficile <span>+1 jour (2)</span></button>
+          <button class="srs-btn srs-good" data-rate="2">Bien <span id="lblGood">+3 jours (3)</span></button>
+          <button class="srs-btn srs-easy" data-rate="3">Facile <span id="lblEasy">+7 jours (4)</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. QUIZ DER / DIE / DAS ==================== -->
+    <section id="view-quiz" class="view">
+      <div class="flex-between">
+        <div>
+          <h1 class="section-title">Quiz spécial der / die / das</h1>
+          <p class="section-desc">Entraîne-toi sur les genres des noms allemands. Raccourcis : <strong>1</strong> (der), <strong>2</strong> (die), <strong>3</strong> (das), <strong>Entrée</strong> (suivant).</p>
+        </div>
+        <div class="flex-gap">
+          <span class="badge badge-success" id="quizScore">Score : 0 / 0</span>
+          <span class="badge badge-warning" id="quizStreak">Série : 0</span>
+        </div>
+      </div>
+
+      <div class="filters-bar">
+        <select id="quizLevel">
+          <option value="ALL">Niveau : Tous</option>
+          <option value="A1">A1 — Débutant</option>
+          <option value="A2">A2 — Élémentaire</option>
+          <option value="B1.1">B1.1 — Intermédiaire</option>
+          <option value="UPTO_A2">Jusqu'à A2</option>
+          <option value="CUSTOM">Mes mots personnels</option>
+        </select>
+        <button class="btn btn-secondary btn-sm" id="quizToggleHint">Afficher la traduction</button>
+        <button class="btn btn-secondary btn-sm" id="quizReset">Nouvelle série</button>
+      </div>
+
+      <div class="quiz-stage">
+        <div class="card" id="quizCard" style="text-align:center; padding:2rem 1.5rem;">
+          <!-- Injecté par JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. EXERCICE ÉCRIT ==================== -->
+    <section id="view-write" class="view">
+      <div class="flex-between">
+        <div>
+          <h1 class="section-title">Exercice écrit (Traduction active)</h1>
+          <p class="section-desc">Traduis en allemand. La correction détecte les fautes de majuscule, d'Umlaut ou d'article.</p>
+        </div>
+        <span class="badge badge-success" id="writeScore">Score : 0 / 0</span>
+      </div>
+
+      <div class="filters-bar">
+        <select id="writeLevel">
+          <option value="ALL">Niveau : Tous</option>
+          <option value="A1">A1 — Débutant</option>
+          <option value="A2">A2 — Élémentaire</option>
+          <option value="B1.1">B1.1 — Intermédiaire</option>
+          <option value="UPTO_A2">Jusqu'à A2</option>
+          <option value="CUSTOM">Mes mots personnels</option>
+        </select>
+        <select id="writeType">
+          <option value="ALL">Type : Tous</option>
+          <option value="nom">Noms uniquement</option>
+          <option value="verbe">Verbes uniquement</option>
+          <option value="other">Adjectifs & Connecteurs</option>
+        </select>
+        <label style="display:flex; align-items:center; gap:0.4rem; font-size:0.88rem; font-weight:600; cursor:pointer;">
+          <input type="checkbox" id="writeRequireArticle" checked>
+          Exiger l'article (der/die/das)
+        </label>
+      </div>
+
+      <div class="quiz-stage">
+        <div class="card" id="writeCard">
+          <!-- Injecté par JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. CONJUGAISON (NOUVEAU) ==================== -->
+    <section id="view-conjugation" class="view">
+      <div class="flex-between">
+        <div>
+          <h1 class="section-title">Conjugaison allemande (A1 → B1.1)</h1>
+          <p class="section-desc">Tableaux des temps essentiels (Präsens, Perfekt, Präteritum, Konjunktiv II, Imperativ) et entraînement en contexte.</p>
+        </div>
+        <span class="badge badge-success" id="conjSessionScore">Score : 0 / 0</span>
+      </div>
+
+      <div class="sub-tabs" role="tablist">
+        <button class="sub-tab-btn active" data-conjsub="ref">Tableaux & Référence (36 verbes)</button>
+        <button class="sub-tab-btn" data-conjsub="train">Entraînement Conjugaison</button>
+      </div>
+
+      <!-- Sous-mode 1 : Tableaux & Référence -->
+      <div id="conj-sub-ref">
+        <div class="filters-bar">
+          <select id="conjFilterLevel">
+            <option value="ALL">Niveau : Tous</option>
+            <option value="A1">A1</option>
+            <option value="A2">A2</option>
+            <option value="B1.1">B1.1</option>
+          </select>
+          <select id="conjFilterCat">
+            <option value="ALL">Catégorie : Toutes</option>
+            <option value="Auxiliaires">Auxiliaires</option>
+            <option value="Modaux">Verbes de modalité</option>
+            <option value="Réguliers">Verbes réguliers</option>
+            <option value="Irréguliers / Forts">Irréguliers / Forts</option>
+            <option value="Séparables">Verbes séparables</option>
+            <option value="Inséparables">Verbes inséparables</option>
+            <option value="Réfléchis">Verbes réfléchis</option>
+          </select>
+          <select id="conjVerbSelect"></select>
+        </div>
+
+        <div id="conjTableDisplay"></div>
+      </div>
+
+      <!-- Sous-mode 2 : Entraînement Conjugaison -->
+      <div id="conj-sub-train" class="hidden">
+        <div class="filters-bar">
+          <select id="conjTrainLevel">
+            <option value="ALL">Niveau : Tous</option>
+            <option value="A1">A1 — Débutant</option>
+            <option value="A2">A2 — Élémentaire</option>
+            <option value="B1.1">B1.1 — Intermédiaire</option>
+          </select>
+          <select id="conjTrainTense">
+            <option value="ALL">Temps : Tous</option>
+            <option value="Präsens">Präsens</option>
+            <option value="Perfekt">Perfekt</option>
+            <option value="Präteritum">Präteritum</option>
+            <option value="Konjunktiv II">Konjunktiv II</option>
+          </select>
+          <select id="conjTrainMode">
+            <option value="WRITE">Mode : Saisie écrite</option>
+            <option value="MCQ">Mode : QCM (4 choix)</option>
+          </select>
+        </div>
+
+        <div class="quiz-stage">
+          <div class="card" id="conjTrainCard"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. GRAMMAIRE (NOUVEAU) ==================== -->
+    <section id="view-grammar" class="view">
+      <div class="flex-between">
+        <div>
+          <h1 class="section-title">Grammaire allemande (A1 → B1.1)</h1>
+          <p class="section-desc">Fiches synthétiques par niveau, tableaux de déclinaison et exercices commentés.</p>
+        </div>
+        <span class="badge badge-success" id="gramSessionScore">Score : 0 / 0</span>
+      </div>
+
+      <div class="sub-tabs" role="tablist">
+        <button class="sub-tab-btn active" data-gramsub="sheets">Fiches de grammaire</button>
+        <button class="sub-tab-btn" data-gramsub="train">Exercices de grammaire</button>
+      </div>
+
+      <!-- Sous-mode 1 : Fiches de grammaire -->
+      <div id="gram-sub-sheets">
+        <div class="filters-bar">
+          <select id="gramSheetLevel">
+            <option value="ALL">Tous les niveaux (A1 → B1.1)</option>
+            <option value="A1">A1 — Nominatif, Accusatif, Ordre des mots</option>
+            <option value="A2">A2 — Datif, Prépositions, Subordonnées (weil/dass/wenn)</option>
+            <option value="B1.1">B1.1 — Déclinaison adjectif, Connecteurs, Génitif, Relatives, Infinitif</option>
+          </select>
+        </div>
+        <div id="gramSheetsContainer"></div>
+      </div>
+
+      <!-- Sous-mode 2 : Exercices de grammaire -->
+      <div id="gram-sub-train" class="hidden">
+        <div class="filters-bar">
+          <select id="gramTrainLevel">
+            <option value="ALL">Niveau : Tous</option>
+            <option value="A1">A1</option>
+            <option value="A2">A2</option>
+            <option value="B1.1">B1.1</option>
+          </select>
+          <select id="gramTrainTopic">
+            <option value="ALL">Thème : Tous</option>
+            <option value="Cas & Prépositions">Cas & Prépositions</option>
+            <option value="Ordre des mots & Connecteurs">Ordre des mots & Connecteurs</option>
+            <option value="Déclinaison de l'adjectif">Déclinaison de l'adjectif</option>
+            <option value="Relatives & Infinitif">Relatives & Infinitif</option>
+          </select>
+          <select id="gramTrainMode">
+            <option value="MCQ">Mode : QCM</option>
+            <option value="WRITE">Mode : Saisie écrite</option>
+          </select>
+        </div>
+
+        <div class="quiz-stage">
+          <div class="card" id="gramTrainCard"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. LEXIQUE & MES MOTS ==================== -->
+    <section id="view-lexicon" class="view">
+      <div class="flex-between">
+        <div>
+          <h1 class="section-title">Lexique & Mes mots</h1>
+          <p class="section-desc">Recherche un mot, ajoute le vocabulaire de ton cours B1.1 ou sauvegarde tes données hors ligne.</p>
+        </div>
+        <button class="btn btn-primary" id="btnOpenAddModal">+ Ajouter un mot</button>
+      </div>
+
+      <div class="filters-bar">
+        <input type="text" id="lexSearch" class="form-control" placeholder="Rechercher (allemand ou français)...">
+        <select id="lexLevel">
+          <option value="ALL">Niveau : Tous</option>
+          <option value="A1">A1</option>
+          <option value="A2">A2</option>
+          <option value="B1.1">B1.1</option>
+          <option value="CUSTOM">Mes mots</option>
+        </select>
+        <select id="lexCategory">
+          <option value="ALL">Thème : Tous</option>
+        </select>
+        <select id="lexType">
+          <option value="ALL">Type : Tous</option>
+          <option value="nom">Nom</option>
+          <option value="verbe">Verbe</option>
+          <option value="adjectif">Adjectif</option>
+          <option value="connecteur/expression">Connecteur / Expr.</option>
+        </select>
+        <select id="lexStatus">
+          <option value="ALL">Statut : Tous</option>
+          <option value="new">Nouveau</option>
+          <option value="learning">En cours</option>
+          <option value="mastered">Maîtrisé</option>
+        </select>
+      </div>
+
+      <div class="flex-between" style="margin-bottom:0.75rem;">
+        <span style="font-size:0.88rem; color:var(--text-muted); font-weight:600;" id="lexCount">0 mots affichés</span>
+      </div>
+
+      <div id="lexList" class="vocab-list"></div>
+
+      <!-- Sauvegarde hors ligne -->
+      <div class="card mt-2">
+        <h2 style="font-size:1.1rem; font-weight:700; margin-bottom:0.4rem;">Sauvegarde hors ligne</h2>
+        <p style="font-size:0.88rem; color:var(--text-muted); margin-bottom:1rem;">
+          Tes progrès et tes mots personnels sont stockés localement sur cet appareil. Exporte un fichier <code>.json</code> pour ne rien perdre ou transférer tes données entre PC et téléphone.
+        </p>
+        <div class="flex-gap">
+          <button class="btn btn-secondary" id="btnExport">Exporter mes données (.json)</button>
+          <label class="btn btn-secondary" style="cursor:pointer;">
+            Importer une sauvegarde (.json)
+            <input type="file" id="inputImport" accept=".json" class="hidden">
+          </label>
+          <button class="btn btn-danger" id="btnResetProgress">Réinitialiser la progression</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================================================================
+       MODALE AJOUT / MODIFICATION DE MOT
+       ======================================================================== -->
+  <div class="modal-backdrop" id="wordModal" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <div class="flex-between" style="margin-bottom:1rem;">
+        <h2 id="wordModalTitle" style="font-size:1.2rem; font-weight:800;">Ajouter un mot</h2>
+        <button class="btn btn-secondary btn-sm" id="btnCloseWordModal">Fermer</button>
+      </div>
+      <form id="wordForm">
+        <input type="hidden" id="wfId">
+        <div class="grid-2">
+          <div class="form-group">
+            <label for="wfLevel">Niveau</label>
+            <select id="wfLevel" required>
+              <option value="A1">A1</option>
+              <option value="A2">A2</option>
+              <option value="B1.1" selected>B1.1</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="wfType">Type de mot</label>
+            <select id="wfType" required>
+              <option value="nom">Nom</option>
+              <option value="verbe">Verbe</option>
+              <option value="adjectif">Adjectif</option>
+              <option value="connecteur/expression">Connecteur / Expression</option>
+            </select>
+          </div>
+        </div>
+        <div class="grid-2">
+          <div class="form-group" id="wfArticleGroup">
+            <label for="wfArticle">Article (pour les noms)</label>
+            <select id="wfArticle">
+              <option value="">Aucun</option>
+              <option value="der">der (masculin)</option>
+              <option value="die">die (féminin)</option>
+              <option value="das">das (neutre)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="wfCategory">Thème</label>
+            <input type="text" id="wfCategory" class="form-control" placeholder="ex: Cours B1.1, Travail..." required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="wfGerman">Mot allemand (sans l'article)</label>
+          <input type="text" id="wfGerman" class="form-control" placeholder="ex: Bewerbung, teilnehmen..." required>
+        </div>
+        <div class="form-group">
+          <label for="wfFrench">Traduction française</label>
+          <input type="text" id="wfFrench" class="form-control" placeholder="ex: la candidature, participer..." required>
+        </div>
+        <div class="form-group">
+          <label for="wfGrammar">Info grammaticale (pluriel, conjugaison, préposition...)</label>
+          <input type="text" id="wfGrammar" class="form-control" placeholder="ex: die Bewerbungen · ou + an + Dativ">
+        </div>
+        <div class="form-group">
+          <label for="wfExDe">Phrase d'exemple en allemand (optionnel)</label>
+          <input type="text" id="wfExDe" class="form-control" placeholder="ex: Ich schicke heute meine Bewerbung ab.">
+        </div>
+        <div class="form-group">
+          <label for="wfExFr">Traduction de l'exemple (optionnel)</label>
+          <input type="text" id="wfExFr" class="form-control" placeholder="ex: J'envoie ma candidature aujourd'hui.">
+        </div>
+        <div class="flex-gap" style="justify-content:flex-end; margin-top:1rem;">
+          <button type="button" class="btn btn-secondary" id="btnCancelWordModal">Annuler</button>
+          <button type="submit" class="btn btn-primary">Enregistrer</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       MODALE DE CONFIRMATION (REMPLACE confirm())
+       ======================================================================== -->
+  <div class="modal-backdrop" id="confirmModal" role="dialog" aria-modal="true">
+    <div class="modal-box" style="max-width:420px;">
+      <h2 id="confirmTitle" style="font-size:1.15rem; font-weight:800; margin-bottom:0.5rem;">Confirmation</h2>
+      <p id="confirmMessage" style="color:var(--text-muted); font-size:0.95rem; margin-bottom:1.25rem;"></p>
+      <div class="flex-gap" style="justify-content:flex-end;">
+        <button class="btn btn-secondary" id="btnConfirmNo">Annuler</button>
+        <button class="btn btn-danger" id="btnConfirmYes">Confirmer</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Conteneur de notifications Toast -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- ========================================================================
+       JAVASCRIPT (BASE DE DONNÉES + LOGIQUE COMPLÈTE)
+       ======================================================================== -->
+
+  <!-- Scripts de données et logique -->
+  <script src="data/vocab-base.js"></script>
+  <script src="data/vocab-netzwerk.js"></script>
+  <script src="data/verbs.js"></script>
+  <script src="data/grammar.js"></script>
+  <script src="js/storage.js"></script>
+
+  <!-- Service Worker (mode hors ligne) -->
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('sw.js');
+    }
+  </script>
+</body>
+</html>
