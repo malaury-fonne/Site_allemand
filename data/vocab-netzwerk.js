@@ -132,19 +132,18 @@ window.VOCAB_NETZWERK = [
   { id: "nw_k1_128", level: "B1-cours", category: "B1 - K1 : Gute Reise!", type: "nom", article: "der", german: "Kausalsatz", french: "proposition causale", grammarInfo: "\"-e", exampleDe: "", exampleFr: "" },
   { id: "nw_k1_129", level: "B1-cours", category: "B1 - K1 : Gute Reise!", type: "nom", article: "der", german: "Konzessivsatz", french: "proposition concessive", grammarInfo: "\"-e", exampleDe: "", exampleFr: "" }
 ];
-(function () {
-  const nw = (id, cat, type, art, de, fr, gram = "", exDe = "", exFr = "") => ({
-    id, level: "B1-cours", category: cat, type, article: art,
-    german: de, french: fr, grammarInfo: gram, exampleDe: exDe, exampleFr: exFr
-  });
+const nw = (id, cat, type, art, de, fr, gram = "", exDe = "", exFr = "") => ({
+  id, level: "B1.1", category: cat, type, article: art,
+  german: de, french: fr, grammarInfo: gram, exampleDe: exDe, exampleFr: exFr
+});
 
-  const K2 = "B1 - K2 : Das ist ja praktisch!";
-  const K3 = "B1 - K3 : Veränderungen";
-  const K4 = "B1 - K4 : Arbeitswelt";
-  const K5 = "B1 - K5 : Umweltfreundlich?";
-  const K6 = "B1 - K6 : Blick nach vorn";
+const K2 = "B1 - K2 : Das ist ja praktisch!";
+const K3 = "B1 - K3 : Veränderungen";
+const K4 = "B1 - K4 : Arbeitswelt";
+const K5 = "B1 - K5 : Umweltfreundlich?";
+const K6 = "B1 - K6 : Blick nach vorn";
 
-  window.VOCAB_NETZWERK = (window.VOCAB_NETZWERK || []).concat([
+window.VOCAB_NETZWERK = window.VOCAB_NETZWERK.concat([
     // =========================================================================
     // KAPITEL 2 : Das ist ja praktisch!
     // =========================================================================
@@ -1015,4 +1014,3 @@ window.VOCAB_NETZWERK = [
     nw("nw_k6_134", K6, "nom", "der", "Doktorand", "doctorant", "-en (f. -in, -nen)"),
     nw("nw_k6_135", K6, "nom", "der", "Internationalismus", "internationalisme", "-Internationalismen")
   ]);
-});
