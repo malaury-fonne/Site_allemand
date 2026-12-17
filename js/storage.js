@@ -305,7 +305,8 @@
         const levels = [
           { code: 'A1', label: 'A1 — Débutant' },
           { code: 'A2', label: 'A2 — Élémentaire' },
-          { code: 'B1.1', label: 'B1.1 — Intermédiaire' }
+          { code: 'B1.1', label: 'B1.1 — Intermédiaire' },
+          { code: 'B1-Netzwerk', label: 'B1 — Netzwerk' }
         ];
 
         const barsHost = document.getElementById('levelProgressBars');
