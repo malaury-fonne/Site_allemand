@@ -133,7 +133,7 @@ window.VOCAB_NETZWERK = [
   { id: "nw_k1_129", level: "B1-cours", category: "B1 - K1 : Gute Reise!", type: "nom", article: "der", german: "Konzessivsatz", french: "proposition concessive", grammarInfo: "\"-e", exampleDe: "", exampleFr: "" }
 ];
 const nw = (id, cat, type, art, de, fr, gram = "", exDe = "", exFr = "") => ({
-  id, level: "B1.1", category: cat, type, article: art,
+  id, level: "B1-cours", category: cat, type, article: art,
   german: de, french: fr, grammarInfo: gram, exampleDe: exDe, exampleFr: exFr
 });
 
