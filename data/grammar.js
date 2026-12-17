@@ -202,4 +202,3 @@ window.GRAM_EXERCISES = [
   { id: 'ge51', level: 'B1.1', topic: 'Relatives & Infinitif', prompt: 'Ich spare Geld, ___ nächsten Sommer eine Reise zu machen.', answer: 'um', options: ['um', 'ohne', 'anstatt', 'damit'], explanation: 'Même sujet + but (« pour / afin de ») → construction infinitive « um ... zu + Infinitiv ».' },
   { id: 'ge52', level: 'B1.1', topic: 'Relatives & Infinitif', prompt: 'Er ist aus dem Haus gegangen, ___ sich zu verabschieden.', answer: 'ohne', options: ['ohne', 'um', 'anstatt', 'weil'], explanation: '« ohne ... zu + Infinitiv » signifie « sans + infinitif » (sans dire au revoir).' }
 ];
-
