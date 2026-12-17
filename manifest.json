@@ -1,1 +1,11 @@
+{
+  "name": "DeutschFlow — Vocabulaire Allemand",
+  "short_name": "DeutschFlow",
+  "description": "Application hors ligne d'apprentissage de l'allemand (A1 → B1.1)",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b1120",
+  "theme_color": "#2563eb",
+  "lang": "fr"
+}
 
