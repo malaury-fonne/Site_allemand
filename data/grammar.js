@@ -127,7 +127,18 @@ window.GRAMMAR_SHEETS = [
       { de: 'Das ist der Kollege, dem (Dat.) ich gestern geholfen habe.', fr: 'C’est le collègue que j’ai aidé hier. (helfen + Dativ → dem).' },
       { de: 'Ich lerne Deutsch, um in Deutschland zu arbeiten.', fr: 'J’apprends l’allemand pour travailler en Allemagne.' }
     ]
-  }
+  },
+  {
+    id: 'g_k2',
+    level: 'B1.1',
+    title: 'Le Konjunktiv II (souhaits, politesse, hypothèses)',
+    rule: '• Formation : Präteritum + terminaisons (-e, -est, -e, -en, -et, -en) + Umlaut (ä, ö, ü) sur les voyelles a, o, u pour les verbes forts et modaux.\n• Auxiliaires & modaux : on utilise la forme directe (wäre, hätte, würde, könnte, müsste, sollte, dürfte).\n• Autres verbes : au quotidien, on utilise la forme périphrastique würde + Infinitiv en fin de phrase.\n• Emplois principaux : demande polie, conseil (sollte / an deiner Stelle würde ich...), souhait irréel (wenn... doch / nur!), hypothèse irréelle (wenn..., dann...).',
+    tableHtml: '<table class="gram-table"><thead><tr><th>Pronom</th><th>sein</th><th>haben</th><th>werden</th><th>können</th><th>müssen</th><th>sollen</th></tr></thead><tbody><tr><td>ich</td><td>wäre</td><td>hätte</td><td>würde</td><td>könnte</td><td>müsste</td><td>sollte</td></tr><tr><td>du</td><td>wärst</td><td>hättest</td><td>würdest</td><td>könntest</td><td>müsstest</td><td>solltest</td></tr><tr><td>er/sie/es</td><td>wäre</td><td>hätte</td><td>würde</td><td>könnte</td><td>müsste</td><td>sollte</td></tr><tr><td>wir</td><td>wären</td><td>hätten</td><td>würden</td><td>könnten</td><td>müssten</td><td>sollten</td></tr><tr><td>ihr</td><td>wärt</td><td>hättet</td><td>würdet</td><td>könntet</td><td>müsstet</td><td>solltet</td></tr><tr><td>sie/Sie</td><td>wären</td><td>hätten</td><td>würden</td><td>könnten</td><td>müssten</td><td>sollten</td></tr></tbody></table>',
+    examples: [
+      { de: 'Könnten Sie mir bitte helfen?', fr: 'Pourriez-vous m’aider, s’il vous plaît ? (politesse)' },
+      { de: 'Wenn ich mehr Zeit hätte, würde ich mehr lesen.', fr: 'Si j’avais plus de temps, je lirais davantage. (hypothèse irréelle)' },
+      { de: 'Du solltest mehr schlafen.', fr: 'Tu devrais dormir davantage. (conseil)' }
+    ]
 ];
 
 // Banque de 52 exercices de grammaire commentés
